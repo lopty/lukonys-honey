@@ -1,0 +1,40 @@
+/* Soft, tonal, rounded mobile skin. Phones only; desktop is unchanged. */
+@media(max-width:720px){
+ :root{--soft-bg:#f7f0e1;--soft-card:#fffcf5;--soft-tint:#ede2c8;--soft-radius:26px}
+ body,.site-header{background:var(--soft-bg)}
+ .site-header{box-shadow:none}
+ .site-header .header-actions button{width:44px;height:44px;border-radius:50%;background:var(--soft-card);display:grid;place-items:center;position:relative;padding:0}
+ .header-actions [data-count]{position:absolute;top:-2px;right:-2px}
+ .wordmark img{mix-blend-mode:multiply}
+
+ /* big pill search */
+ .home-page .header-search{height:58px;min-height:58px;border:0;border-radius:999px;background:var(--soft-tint);padding:0 22px;font-size:15px;color:var(--ink);margin-top:8px}
+ .home-page .header-search .icon{width:21px;height:21px}
+
+ /* category shortcuts: all six on one centred line */
+ .home-page #main>.mobile-discovery{order:2;width:auto;margin:0 16px 12px;padding:18px 6px 16px;background:var(--soft-card);border-radius:var(--soft-radius)}
+ .home-page .mobile-section-head{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .home-page .mobile-category-grid{display:flex;justify-content:center;gap:4px}
+ .home-page .mobile-category{flex:1 1 0;max-width:96px;min-width:0;gap:8px}
+ .home-page .mobile-category .category-portrait{width:100%;max-width:72px;height:auto;aspect-ratio:1}
+ .home-page .mobile-category>span:last-child{font-size:clamp(9.5px,2.8vw,12px);font-weight:400}
+
+ /* the shop page has its own search field, so drop the header one there */
+ body:has(.shop-search) .header-search{display:none}
+
+ /* content cards */
+ .home-page #main>.campaign-hero{order:1;margin:10px 16px 12px;width:auto;border-radius:var(--soft-radius);overflow:hidden}
+ .home-page #main>.favourites,.home-page #main>.honey-stories,.home-page #main>.category-section,.home-page #main>.gift-editorial,.home-page #main>.moment-section,.home-page #main>.story-strip,.home-page #main>.rich-section,.home-page #main>.contact-band,.home-page #main>section.section{width:auto;margin:0 16px 12px;padding:22px 16px;border:0;border-radius:var(--soft-radius);background:var(--soft-card);overflow:hidden}
+ .product-card,.home-page .favourites .product-card{border:0;border-radius:20px;background:#fff;box-shadow:0 1px 3px rgba(80,55,20,.07)}
+ .product-card .add-product,.button{border-radius:999px!important}
+ body:not(.home-page) .header-search{flex-basis:44px;width:44px;height:44px;min-height:44px;border-radius:50%;background:var(--soft-card)}
+ .story-open,.moment-tile,.journal-card>div,.detail-image,.collection-image{border-radius:20px;overflow:hidden}
+ .shop-search,.search-field{border-radius:999px}
+ .site-dialog{border-radius:var(--soft-radius)}
+
+ /* bottom bar with a pill behind the current tab */
+ .mobile-shop-dock{background:var(--soft-card);border:0;border-radius:var(--soft-radius) var(--soft-radius) 0 0;box-shadow:0 -4px 20px rgba(80,55,20,.09)}
+ .mobile-shop-dock>a,.mobile-shop-dock>button{font-size:11px}
+ .mobile-shop-dock [aria-current="page"]::before{display:none}
+ .mobile-shop-dock [aria-current="page"] .icon{box-sizing:content-box;padding:3px 17px;margin:-3px 0;border-radius:999px;background:var(--soft-tint)}
+}

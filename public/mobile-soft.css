@@ -1,4 +1,4 @@
-/* Soft, tonal, rounded mobile skin. Phones only; desktop is unchanged. */
+/* Soft, tonal, rounded skin. Phone rules first, then tablet and desktop. */
 @media(max-width:720px){
  :root{--soft-bg:#f7f0e1;--soft-card:#fffcf5;--soft-tint:#ede2c8;--soft-radius:26px}
  body,.site-header{background:var(--soft-bg)}
@@ -37,4 +37,49 @@
  .mobile-shop-dock>a,.mobile-shop-dock>button{font-size:11px}
  .mobile-shop-dock [aria-current="page"]::before{display:none}
  .mobile-shop-dock [aria-current="page"] .icon{box-sizing:content-box;padding:3px 17px;margin:-3px 0;border-radius:999px;background:var(--soft-tint)}
+}
+
+@media(min-width:721px){
+ :root{--soft-bg:#f7f0e1;--soft-card:#fffcf5;--soft-tint:#ede2c8;--soft-radius:32px;--soft-width:min(1200px,calc(100% - 64px))}
+ body,.site-header,.site-footer{background:var(--soft-bg)}
+ .site-header{box-shadow:none}
+ .wordmark img{mix-blend-mode:multiply}
+
+ /* header: pill search, pill menu bar */
+ .header-search,.home-page .header-search{min-height:52px;border:0;border-radius:999px;background:var(--soft-tint);padding-inline:24px;font-size:14px;color:var(--ink)}
+ .header-contact,.selection-button{background:var(--soft-card);border-radius:999px;padding:9px 16px;min-height:48px}
+ .nav-row{border:0;background:transparent;padding-bottom:12px}
+ .nav-inner{width:var(--soft-width);background:var(--soft-card);border-radius:999px;padding-inline:26px}
+ .mega-menu{border-radius:24px;overflow:hidden}
+
+ /* page order: banner, categories, then products */
+ .home-page #main{display:flex;flex-direction:column;gap:20px;padding-bottom:20px}
+ .home-page #main>*{order:10}
+ .home-page #main>.campaign-hero{order:1}.home-page #main>.category-section{order:2}.home-page #main>.favourites{order:3}.home-page #main>.honey-stories{order:4}.home-page #main>.values-ribbon{order:5}.home-page #main>.rich-section{order:11}.home-page #main>.contact-band{order:12}
+ .home-page #main>*{width:var(--soft-width);margin:0 auto;border:0;border-radius:var(--soft-radius);overflow:hidden}
+ .home-page #main>.mobile-discovery{display:none}
+ .home-page #main>section.section,.home-page #main>.honey-stories,.home-page #main>.story-strip,.home-page #main>.rich-section,.home-page #main>.contact-band,.home-page #main>.moment-section{background:var(--soft-card);padding:40px clamp(20px,3vw,44px)}
+ .home-page #main>.values-ribbon{background:var(--soft-tint)}
+ .home-page #main>.gift-editorial{background:var(--soft-card)}
+ .home-page #main>* .wrap{width:100%}
+ .header-inner.wrap,.nav-inner.wrap,.site-footer>.wrap{width:var(--soft-width);margin-inline:auto}
+ .home-page #main>.values-ribbon>.wrap{padding-inline:36px}
+
+ /* categories: circles on one centred line */
+ .home-page .category-section .section-heading{justify-content:center;text-align:center}
+ .home-page .category-grid{display:flex;justify-content:center;gap:clamp(20px,6vw,88px)}
+ .home-page .category-card{flex:0 1 180px;min-width:0;text-align:center;background:none;border:0;padding:0}
+ .home-page .category-card>div{width:100%;aspect-ratio:1;height:auto;border:0;border-radius:50%;overflow:hidden;background:#fff1ce;transition:transform .2s}
+ .home-page .category-card:nth-child(2)>div{background:#ffeaf2}.home-page .category-card:nth-child(3)>div{background:#f1edf8}.home-page .category-card:nth-child(4)>div{background:#edf7f0}
+ .home-page .category-card img{mix-blend-mode:multiply}
+ .home-page .category-card:hover>div{transform:translateY(-4px)}
+ .home-page .category-card h3{text-align:center;justify-content:center}
+
+ /* cards and buttons */
+ .product-card,.home-page .favourites .product-card,.journal-card{border:0;border-radius:24px;background:#fff;box-shadow:0 1px 3px rgba(80,55,20,.07);overflow:hidden}
+ .product-card{transition:transform .2s,box-shadow .2s}
+ .product-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(80,55,20,.12)}
+ .product-card .add-product,.button,.filter-button,.shop-search,.search-field{border-radius:999px!important}
+ .story-open,.moment-tile,.journal-card>div,.detail-image,.collection-image{border-radius:24px;overflow:hidden}
+ .site-dialog{border-radius:var(--soft-radius)}
 }

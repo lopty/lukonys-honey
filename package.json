@@ -1,0 +1,9 @@
+{
+  "name":"lukonys-honey",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "description":"A static, WhatsApp-first boutique website for Lukonys Honey",
+  "scripts":{"build":"node build.mjs","dev":"node server.mjs","start":"node server.mjs","check":"node check.mjs"},
+  "engines":{"node":">=20"}
+}

@@ -1,0 +1,93 @@
+/* Circular frames are reserved for category shortcuts. Everything else stays photographic. */
+.campaign-carousel{width:100%;min-height:520px;margin:0 0 36px;border:0;border-radius:0;background:#30282e;overflow:hidden}
+.campaign-track{inset:0;border-radius:0}.campaign-panel{background:#30282e;overflow:hidden}
+.campaign-panel .campaign-copy{left:max(48px,calc((100% - 1280px)/2));width:45%;max-width:570px;padding:42px 0 72px;z-index:2;color:#fff;text-shadow:0 2px 10px #0003}
+.campaign-panel .campaign-media{position:absolute;inset:0;left:0;width:100%;height:100%;display:block;background:none;overflow:hidden;z-index:1}
+.campaign-panel .campaign-media>img{position:absolute;inset:0;width:100%;max-width:none;height:100%;max-height:none;object-fit:cover;object-position:50% 52%;transform:none;filter:none}
+.campaign-panel .campaign-media:after{content:'';display:block;position:absolute;inset:0;width:100%;height:100%;background:rgba(18,14,20,.24);pointer-events:none;z-index:1}
+.campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-family:var(--sans);font-size:46px;font-style:normal;font-weight:600;line-height:1.12;letter-spacing:-.035em;color:#fff}
+.campaign-panel .campaign-title em{margin-top:6px}
+.campaign-panel .campaign-copy>p:not(.eyebrow){max-width:410px;font-size:15px;color:#fff;line-height:1.8}
+.campaign-copy>.eyebrow{color:#fff;font-weight:500}
+.campaign-copy .hero-buttons .secondary{background:#fff;color:#242024;border-color:#fff;text-shadow:none}
+.campaign-copy .hero-buttons .primary{text-shadow:none}
+.campaign-carousel-controls{left:max(48px,calc((100% - 1280px)/2));right:max(48px,calc((100% - 1280px)/2));bottom:12px;color:#fff}
+.campaign-rotation-toggle,.campaign-rotation-toggle:hover{color:#fff;background:none;text-shadow:0 1px 4px #0006}
+.campaign-dot{border-color:#fff;background:transparent}.campaign-dot[aria-current=true]{background:#fff;border-color:#fff}.campaign-dots{filter:drop-shadow(0 1px 2px #0007)}
+.category-card{text-align:center}.category-card>div{width:min(100%,210px);height:auto;aspect-ratio:1;border-radius:50%;border:0;overflow:hidden;margin-inline:auto;background:#fff3d4}
+.category-card:nth-child(2)>div{background:#ffeaf2}.category-card:nth-child(3)>div{background:#f1edf8}.category-card:nth-child(4)>div{background:#edf7f0}
+.category-card:nth-child(even){padding-top:24px}
+.category-card img,.category-card:hover img,.category-card:last-child img,.category-card:last-child:hover img{width:100%;height:100%;object-fit:contain;transform:scale(var(--circle-scale,1));transition:none}
+.category-card h3{display:block;font-size:19px;margin-top:18px}.category-card>p{font-size:13px;line-height:1.7}
+.product-photo,.home-page .favourites .product-photo{aspect-ratio:1;border-radius:10px;background:#fff}
+.product-meta .product-weight,.home-page .favourites .product-meta .product-weight{position:static;float:right;display:inline-block;margin:0 0 7px 8px;border-radius:20px;padding:2px 7px;font-size:10px}
+.product-meta h3{clear:both}.product-family{padding-top:2px}
+.gift-photo,.detail-image,.editorial-hero>img,.journal-card>div,.collection-image,.article-photo,.story-image,.landscape-photo img{border-radius:12px}
+.honey-stories{padding-block:58px}.honey-stories .section-heading{margin-bottom:30px}
+.honey-stories .story-rail{grid-auto-columns:calc((100% - 64px)/3);gap:32px}
+.story-card{border:0;background:none}.story-card .story-open{aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#f8f5f4}
+.story-card .story-open>img{width:100%;height:100%;object-fit:cover;object-position:50% 43%}
+.story-copy{padding:20px 0 0}.story-copy>.eyebrow{display:none}.story-copy h3{font-size:21px;line-height:1.4;font-weight:500;letter-spacing:-.025em;margin:0;max-width:340px}
+.story-product{padding:9px 0;min-height:0;background:none;font-size:13px;color:var(--muted)}.story-product:hover{background:none;color:var(--berry)}
+.story-product>span{font-size:13px;line-height:1.6}.story-section-note{margin-top:20px}
+@media(max-width:1150px){.campaign-panel .campaign-copy{left:32px;width:47%;max-width:520px}.campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-size:40px}.campaign-carousel-controls{left:32px;right:32px}.category-card>div{width:180px}}
+@media(max-width:1000px){.campaign-carousel{min-height:460px}.campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-size:34px}.campaign-panel .campaign-copy>p:not(.eyebrow){font-size:14px;max-width:315px}.category-card>div{width:155px}.honey-stories .story-rail{grid-auto-columns:calc((100% - 28px)/2);gap:28px}.story-copy h3{font-size:20px}}
+@media(max-width:720px){
+ .campaign-carousel{min-height:300px;margin:0 0 20px;border:0;border-radius:0;order:1}
+ .campaign-panel{display:flex;align-items:center}.campaign-panel .campaign-copy{left:18px;width:56%;padding:22px 0 52px;max-width:none}
+ .campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-size:25px;line-height:1.12;letter-spacing:-.035em}
+ .campaign-panel .campaign-media{inset:0;left:0;width:100%;height:100%}.campaign-panel .campaign-media>img{object-position:75% 50%}.campaign-panel[data-campaign-id=gifting] .campaign-media>img{object-position:100% 50%}
+ .campaign-panel .campaign-media:after{inset:0;width:100%;height:100%;background:rgba(18,14,20,.24)}
+ .campaign-panel .hero-buttons{margin-top:20px}.campaign-panel .hero-buttons .button{font-size:11px;padding:11px 13px;min-height:43px;gap:6px;max-width:100%}.campaign-panel .hero-buttons .button .icon{width:15px;height:15px}
+ .campaign-carousel-controls{left:18px;right:18px;bottom:0;min-height:40px}.campaign-rotation-toggle{min-height:40px;height:40px}
+ .home-page .mobile-discovery{padding-top:3px;padding-bottom:28px}.mobile-category-grid{gap:18px 10px}
+ .mobile-category{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:11px;min-height:0;padding:0;background:none!important;border:0;text-align:center;overflow:visible}
+ .mobile-category .category-portrait{display:block;width:82px;height:82px;border-radius:50%;overflow:hidden;background:#fff2cf}
+ .mobile-category:nth-child(2) .category-portrait{background:#ffeaf2}.mobile-category:nth-child(3) .category-portrait{background:#edf7f0}.mobile-category:nth-child(4) .category-portrait{background:#f1edf8}.mobile-category:nth-child(5) .category-portrait{background:#edf7f0}.mobile-category:nth-child(6) .category-portrait{background:#fff2cf}
+ .mobile-category img{width:100%;height:100%;object-fit:contain;transform:scale(var(--circle-scale,1));mix-blend-mode:multiply}
+ .mobile-category>span:last-child{font-size:11px;line-height:1.4;font-weight:500;max-width:105px;color:var(--ink)}.mobile-category:hover{box-shadow:none}
+ .category-card:nth-child(even){padding-top:0}
+ .product-meta .product-weight,.home-page .favourites .product-meta .product-weight{font-size:9px;margin-bottom:5px}
+ .home-page .honey-stories{padding-block:37px}.honey-stories .section-heading{margin-bottom:24px}.home-page .honey-stories .section-intro{font-size:13px}
+ .home-page .honey-stories .story-rail{grid-auto-columns:86%;gap:20px}.story-card .story-open{aspect-ratio:4/3;border-radius:10px}.story-copy{padding-top:17px}.story-copy h3{font-size:19px;font-weight:500}.story-product{font-size:12px;padding-top:8px}
+}
+@media(max-width:360px){.campaign-carousel{min-height:280px}.campaign-panel .campaign-copy{left:15px;width:56%}.campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-size:23px}.campaign-panel .hero-buttons .button{font-size:10px;padding-inline:11px}.mobile-category .category-portrait{width:72px;height:72px}.mobile-category>span:last-child{font-size:10px}}
+
+/* Longer headline lines, with no forced stacked phrases. */
+.campaign-carousel .campaign-panel{transform:translateX(100%)}
+.campaign-carousel .campaign-panel.is-active{transform:translateX(0)}
+.campaign-panel .campaign-copy{width:calc(100% - 96px);max-width:1280px}
+.campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-size:clamp(26px,3vw,42px);line-height:1.2}
+.campaign-panel .campaign-title em{display:inline;margin:0;font:inherit;color:inherit;letter-spacing:inherit}
+.campaign-panel .campaign-copy>p:not(.eyebrow){max-width:650px}
+@media(max-width:1150px){.campaign-panel .campaign-copy{width:calc(100% - 64px);max-width:none}}
+@media(max-width:720px){
+ .campaign-panel .campaign-copy{left:18px;width:calc(100% - 36px)}
+ .campaign-panel .campaign-copy{align-self:flex-start;padding-top:28px}
+ .campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-size:clamp(18px,5.3vw,23px);line-height:1.25;white-space:nowrap}
+ .home-page .section-heading{flex-wrap:wrap;gap:12px}
+ .home-page .section-heading>div:first-child{flex:1 1 100%;width:100%;max-width:none}
+ .home-page .section-heading h2,.home-page .favourites .section-heading h2{width:100%;max-width:none;font-size:clamp(18px,5.1vw,22px);line-height:1.3;white-space:nowrap}
+ .home-page .section-heading>.text-link{margin-left:auto;font-size:11px}
+ .home-page .story-rail-controls{display:none}
+}
+@media(max-width:360px){.campaign-panel .campaign-copy{left:15px;width:calc(100% - 30px)}}
+
+/* Mobile keeps the desktop panorama and crop instead of zooming into a tall hero. */
+@media(max-width:720px){
+ .campaign-carousel{min-height:0;height:auto;aspect-ratio:36/13}
+ .campaign-panel .campaign-media>img{object-position:50% 52%}
+ .campaign-panel[data-campaign-id=gifting] .campaign-media>img{object-position:50% 42%}
+ .campaign-panel .campaign-copy{align-self:center;left:16px;width:calc(100% - 32px);padding:12px 0 31px}
+ .campaign-panel .campaign-title,.campaign-panel .campaign-title em{font-size:clamp(14px,4vw,18px);line-height:1.2}
+ .campaign-panel .hero-buttons{margin-top:10px}
+ .campaign-panel .hero-buttons .button{min-height:34px;padding:8px 11px;font-size:10px;gap:6px;border-radius:6px}
+ .campaign-panel .hero-buttons .button .icon{width:13px;height:13px}
+ .campaign-carousel-controls{left:16px;right:16px;min-height:28px;bottom:0}
+ .campaign-rotation-toggle{min-height:28px;height:28px;padding:5px 0;font-size:9px}
+}
+@media(max-width:360px){
+ .campaign-panel .campaign-copy{left:15px;width:calc(100% - 30px);padding-top:8px;padding-bottom:28px}
+ .campaign-panel .hero-buttons{margin-top:8px}
+ .campaign-panel .hero-buttons .button{font-size:9px;padding:7px 9px;min-height:32px}
+}

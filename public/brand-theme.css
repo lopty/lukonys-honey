@@ -1,0 +1,178 @@
+@font-face{font-family:Inter;src:url('/fonts/inter-latin-v1.woff2') format('woff2');font-style:normal;font-weight:400 700;font-display:swap}
+/* Brand roles: white canvas, petal surfaces, berry actions, small honey details. */
+:root{
+ --cream:#fff;--paper:#fff;--ink:#302631;--muted:#695b65;--line:#efdfE6;
+ --berry:#9f3458;--berry-dark:#7d2444;--blush:#fff3f7;
+ --gold:#f4c64d;--gold-light:#fff3cb;
+ --petal:#fff2f6;--petal-light:#fff8fb;--petal-line:#ebcbd7;
+ --honey-rose:#9f3458;--honey-petal:#fff0f5;--honey-silk:#fff7dd;
+ --sans:Inter,Arial,sans-serif;--heading:var(--sans);--serif:var(--sans);
+}
+body{background:#fff;color:var(--ink);font-size:15px;font-weight:400}
+button,input,select,textarea{font-family:var(--sans)}button,.button{font-weight:500}
+h1,h2,h3{font-family:var(--heading);font-weight:600;letter-spacing:-.025em;line-height:1.15}
+h1 em,h2 em{font-family:inherit;font-style:normal;font-weight:inherit;color:var(--berry)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline-color:var(--berry)}
+.eyebrow,.section-heading .eyebrow,.journal-card .eyebrow,.story-layout .eyebrow,.contact-band .eyebrow{color:var(--berry)}
+.gift-copy .eyebrow,.contact-number{color:var(--berry)}
+.button.primary{background:var(--berry);border-color:var(--berry);color:#fff}
+.button.primary:hover{background:var(--berry-dark);border-color:var(--berry-dark)}
+.button.secondary{background:#fff;border-color:var(--petal-line);color:var(--berry-dark)}
+.button.secondary:hover{background:var(--petal);border-color:var(--berry)}
+.text-link,.source-note a,.finder-restart,.nav-finder,.collection-card h2>span,.related-guides>a>span,.journal-card h3>span,.guide-link-grid .icon{color:var(--berry)}
+.announcement{background:var(--petal);color:var(--berry-dark)}
+.site-header{background:#fff;box-shadow:0 1px 0 var(--line)}.nav-row{border-color:var(--line)}
+.header-search,.home-page .header-search{background:#fffafb;border-color:var(--line);color:var(--muted)}
+.header-search .icon{color:var(--berry)}.header-search:hover{border-color:var(--petal-line)}
+.nav-inner>nav>a:hover,.mega-menu a:hover{color:var(--berry)}.nav-support{color:var(--muted)}
+.mega-menu{border-color:var(--line);border-top-color:var(--berry);box-shadow:0 15px 30px #63283d0b}
+.mega-menu .eyebrow,.mega-menu a>span{color:var(--muted)}
+.selection-button [data-count]{background:var(--gold-light);border-color:#f0d98b;color:#654800}
+.campaign-carousel{--campaign-surface:#fff;background:var(--campaign-surface);border:1px solid var(--line)}
+.campaign-carousel[data-active-campaign=raspberry]{--campaign-surface:var(--petal)}
+.campaign-carousel[data-active-campaign=gifting]{--campaign-surface:var(--petal-light)}
+.campaign-panel{--campaign-surface:#fff;background:var(--campaign-surface)}
+.campaign-panel[data-campaign-id=raspberry]{--campaign-surface:var(--petal)}
+.campaign-panel[data-campaign-id=gifting]{--campaign-surface:var(--petal-light)}
+.campaign-panel .campaign-title{font-family:var(--heading);font-weight:600;font-size:49px;line-height:1.08;letter-spacing:-.03em;color:var(--ink)}
+.campaign-panel .campaign-title em{font-family:var(--heading);font-weight:600;font-style:normal;font-size:54px;line-height:1.08;letter-spacing:-.03em;color:var(--berry);margin-top:3px}
+.campaign-copy>.eyebrow{color:var(--berry)}.campaign-copy>p:not(.eyebrow){color:var(--muted)}
+.campaign-panel .campaign-media{background:var(--campaign-surface)}
+.campaign-panel .campaign-media:after{content:'';position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(90deg,#fff 0%,#fff 19%,#fffffff0 36%,#ffffff00 61%);pointer-events:none;z-index:1}
+.campaign-panel[data-layout=portrait] .campaign-media:after{inset:0 auto 0 0;width:70px;height:100%;background:linear-gradient(90deg,var(--campaign-surface),transparent)}
+.campaign-copy .hero-buttons .secondary{background:#fff;border-color:var(--petal-line);color:var(--berry-dark)}
+.campaign-arrow,.campaign-rotation-toggle{color:var(--berry);border-color:var(--petal-line);background:#fff}
+.campaign-arrow:hover,.campaign-rotation-toggle:hover{background:var(--petal);border-color:var(--berry)}
+.campaign-dot{background:#fff;border-color:#aa6580}.campaign-dot[aria-current=true]{background:var(--berry);border-color:var(--berry)}
+.campaign-count{color:var(--muted)}
+.values-ribbon{background:#fff;border-color:var(--line)}.values-ribbon strong{color:var(--ink)}.values-ribbon span{color:var(--muted)}
+.category-card>div,.product-card,.detail-image,.audience-hero>img[src*="product-"],.collection-image,.moment-tile{background:#fff;border-color:var(--line)}
+.category-card h3>span{color:var(--berry)}.category-card>p,.product-family,.product-taste,.product-availability{color:var(--muted)}
+.product-card:hover{border-color:#d89eb5}.product-weight{background:var(--gold-light);border-color:#f0d98b;color:#654800}
+.add-product,.home-page .favourites .add-product{background:var(--petal);border-color:var(--petal-line);color:var(--berry-dark)}
+.add-product:hover,.home-page .favourites .add-product:hover{background:var(--berry);border-color:var(--berry);color:#fff}
+.gift-editorial{border-color:var(--line);background:#fff}.gift-photo{background:#fff}
+.gift-copy h2{font-family:var(--heading);font-weight:600;font-size:42px;line-height:1.12;color:var(--ink);letter-spacing:-.025em}
+.soft-section,.moment-section{background:var(--petal-light);border-color:var(--line)}
+.moment-tile>div,.moment-tile>img{background:#fff}.moment-tile .text-link{color:var(--berry)}
+.journal-card>div{background:var(--petal-light)}
+.site-footer{background:var(--petal-light);border-color:var(--line)}
+.footer-grid>div>a:not(.footer-brand),.footer-grid button,.footer-bottom{color:var(--muted)}
+.footer-grid a:hover,.footer-grid button:hover{color:var(--berry)}.footer-grid .footer-contact{color:var(--berry-dark)!important}
+.breadcrumbs{color:var(--muted)}.breadcrumbs [aria-current]{color:var(--ink)}
+.product-subtitle,.detail-image>span,.landscape-photo p,.article-byline,.guide-link-grid>a>span{color:var(--muted)}
+.flavour-note,.step-index,.finder-progress{color:var(--berry)}.serving-grid article{border-top-color:#eab5ca}
+.health-note{background:#f5faf7;border-color:#dbeade}.faq-list summary>span{color:var(--berry)}
+.filter-tabs button,.shop-search{border-color:var(--petal-line);background:#fff;color:var(--muted)}
+.filter-tabs [aria-pressed=true]{background:var(--petal);border-color:var(--berry);color:var(--berry-dark)}
+.filter-tabs button:hover{border-color:var(--berry)}.shop-search .icon,#product-count{color:var(--muted)}
+.inquiry-form{background:var(--petal-light);border-color:var(--line)}
+.inquiry-form input,.inquiry-form select,.inquiry-form textarea,.form-label textarea,.search-field{background:#fff;border-color:var(--petal-line);color:var(--ink)}
+input::placeholder,textarea::placeholder{color:#796773;opacity:1}
+.site-dialog,.reel-viewer{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:0 25px 100px #52223a20}
+.site-dialog::backdrop,.reel-viewer::backdrop{background:#30202b80}
+.finder-options button,.selection-quantity button{background:#fff;border-color:var(--petal-line);color:var(--ink)}
+.finder-options button:hover{background:var(--petal);border-color:var(--berry)}
+.search-result:hover{background:var(--petal-light)}.remove-item{color:var(--berry)}
+.toast{background:#6e2945;border-color:#6e2945;color:#fff}
+.honey-stories .eyebrow{color:var(--berry)}.honey-stories .section-intro,.story-section-note,.story-product small{color:var(--muted)}
+.story-card,.story-rail-controls button{border-color:var(--line)}.story-rail-controls button{color:var(--berry);background:#fff}
+.story-rail-controls button:not(:disabled):hover,.story-product:hover{background:var(--petal)}
+.story-topline{color:#fff}.story-caption{font-family:var(--heading);font-size:25px;font-weight:500;line-height:1.15}
+.story-product>span:last-child{color:var(--berry)}.story-shade{background:linear-gradient(180deg,#30202b14 0%,transparent 38%,#30202b99 100%)}
+.reel-viewer-info>.eyebrow,.reel-view-inquiry{color:var(--berry)}
+.reel-viewer-info>h2{font-family:var(--heading);font-weight:600;font-size:34px;line-height:1.12;color:var(--ink);letter-spacing:-.025em}
+.reel-viewer-info>p:not(.eyebrow),.reel-detail-product p,.reel-dialog-actions,.reel-swipe-note{color:var(--muted)}
+.reel-detail-product{border-color:var(--line)}.reel-viewer-media{background:#fff}.reel-close{background:#fff;border-color:var(--line);color:var(--berry)}
+.reel-dialog-actions button{background:var(--petal-light);border-color:var(--petal-line);color:var(--berry-dark)}
+.footer-motion,.motion-toggle{color:var(--muted)}.motion-toggle:hover{color:var(--berry)}
+.page-intro h1,.editorial-hero h1{font-family:var(--sans);font-size:50px;line-height:1.12;font-weight:600;color:var(--ink)}
+.campaign-pagination{position:absolute;left:50%;transform:translateX(-50%)}
+.campaign-carousel-controls{justify-content:flex-end}
+.campaign-arrow,.campaign-count{display:none}
+.campaign-dots{gap:8px}.campaign-dot{width:6px;height:6px}.campaign-dot[aria-current=true]{width:18px}
+.campaign-rotation-toggle{background:none;border:0;padding:7px 0;min-width:44px;font-size:11px;color:var(--muted)}
+.campaign-rotation-toggle:hover{background:none;color:var(--berry)}
+.campaign-rotation-toggle span{display:inline}.campaign-rotation-toggle svg{display:none}
+.whatsapp-logo{object-fit:contain;filter:none;flex-shrink:0}
+.header-contact .whatsapp-logo{width:30px;height:30px}
+.footer-contact .whatsapp-logo{width:28px;height:28px}.footer-grid .footer-contact{color:#17633d!important}
+.button[href*="wa.me"]{background:#fff;border-color:#bde2cc;color:#17633d}
+.button[href*="wa.me"]:hover{background:#f0fbf4;border-color:#259757}
+.button .whatsapp-logo{width:28px;height:28px}
+.floating-chat{background:#fff;color:#17633d;border-color:#c6e6d2;box-shadow:0 5px 20px #17633d12}
+.floating-chat .whatsapp-logo{width:30px;height:30px}
+@media(max-width:1150px){.campaign-panel .campaign-title{font-size:43px}.campaign-panel .campaign-title em{font-size:47px}.gift-copy h2{font-size:37px}}
+@media(max-width:1000px){.campaign-panel .campaign-title{font-size:34px}.campaign-panel .campaign-title em{font-size:37px}}
+@media(max-width:720px){
+ .campaign-panel .campaign-title{font-size:22px;line-height:1.1}.campaign-panel .campaign-title em{font-size:25px;line-height:1.1}
+ .page-intro h1,.editorial-hero h1{font-size:38px}
+ .campaign-panel .campaign-media:after{inset:0;width:100%;height:100%;background:linear-gradient(90deg,#fff 0%,#fff 36%,#ffffffe6 48%,transparent 72%)}
+ .campaign-panel[data-layout=portrait] .campaign-media:after{inset:0 auto 0 0;width:40px;height:100%;background:linear-gradient(90deg,var(--campaign-surface),transparent)}
+ .campaign-arrow,.campaign-rotation-toggle{background:none;border-color:transparent}
+ .campaign-rotation-toggle{width:auto;flex-basis:auto;padding:10px 0;min-width:44px;font-size:10px}
+ .campaign-rotation-toggle span{display:inline}
+ .mobile-shop-dock .whatsapp-logo{width:26px;height:26px}
+ .mobile-section-head a{color:var(--berry)}
+ .mobile-category:nth-child(1){background:#fff4d6}.mobile-category:nth-child(2){background:#ffeaf2}.mobile-category:nth-child(3){background:#f1f9f3}
+ .mobile-category:nth-child(4){background:#f9edf4}.mobile-category:nth-child(5){background:#ffeef5}.mobile-category:nth-child(6){background:#fff1e8}
+ .mobile-category span{color:var(--ink)}.mobile-category:hover{box-shadow:inset 0 0 0 1px var(--petal-line)}
+ .home-page .favourites .product-card{background:#fff;border-color:var(--line)}.home-page .favourites .product-photo{background:#fff}
+ .home-page .favourites .product-photo img{mix-blend-mode:normal}
+ .home-page .favourites .product-weight{background:var(--gold-light);color:#654800}
+ .home-page .favourites .product-family,.home-page .favourites .product-availability,.home-page .favourites .product-taste{color:var(--muted)}
+ .home-page .honey-stories{border-color:var(--line)}
+ .mobile-shop-dock{background:#fffffffa;border-color:var(--line);box-shadow:0 -5px 25px #63283d06}
+ .mobile-shop-dock>a,.mobile-shop-dock>button{color:var(--muted)}.mobile-shop-dock [aria-current=page]{color:var(--berry)}
+ .mobile-shop-dock [aria-current=page]:before{background:var(--berry)}.mobile-shop-dock [data-count]{background:var(--gold-light);color:#654800}
+ .gift-copy h2{font-size:31px}.reel-viewer-info>h2{font-size:28px}.story-caption{font-size:23px}
+}
+@media(max-width:360px){.campaign-panel .campaign-title{font-size:19px}.campaign-panel .campaign-title em{font-size:22px}.gift-copy h2{font-size:29px}}
+
+/* Pink stays a fine accent; shopping controls use the logo's solid ink. */
+:root{--petal:#fff7fa;--petal-light:#fffcfd}
+.header-search,.home-page .header-search,.inquiry-form,.inquiry-form input,.inquiry-form select,.inquiry-form textarea,.form-label textarea,.search-field,.shop-search{background:#fff}
+.soft-section,.moment-section,.site-footer{background:#fff}
+.add-product,.home-page .favourites .add-product,.product-actions .button.primary,.reel-product-actions button.button{background:#242024;border-color:#242024;color:#fff}
+.add-product:hover,.home-page .favourites .add-product:hover,.product-actions .button.primary:hover,.reel-product-actions button.button:hover{background:#3c343b;border-color:#3c343b;color:#fff}
+.campaign-copy .button.primary{background:var(--berry);border-color:var(--berry);color:#fff}
+.campaign-copy .button.primary:hover{background:var(--berry-dark);border-color:var(--berry-dark)}
+@media(max-width:720px){
+ .mobile-category:nth-child(1){background:#fff9e9}.mobile-category:nth-child(2){background:#fff5f8}.mobile-category:nth-child(3){background:#f6fbf7}
+ .mobile-category:nth-child(4){background:#fcf7fa}.mobile-category:nth-child(5){background:#fff5f9}.mobile-category:nth-child(6){background:#fff8f2}
+ .mobile-category{border:1px solid #f1e6eb}
+}
+
+/* Controls have deliberate weight and optical alignment, never font glyph icons. */
+.button{font-size:14px;font-weight:600;min-height:49px;padding:13px 24px;border-radius:8px;gap:12px}
+.button .icon{width:19px;height:19px;stroke-width:2}
+.button .whatsapp-logo{width:28px;height:28px}
+.button.secondary{border-width:1.5px}
+.campaign-copy .hero-buttons .button{font-size:13px;font-weight:600;min-height:48px;padding:12px 20px;border-radius:8px}
+.add-product,.home-page .favourites .add-product{font-size:13px;font-weight:600;min-height:46px;padding:10px 12px;border-radius:8px;gap:7px}
+.add-product .icon{width:18px;height:18px;stroke-width:2}
+.header-actions button,.header-search{font-weight:500}
+.nav-inner>nav{font-size:14px;font-weight:600;line-height:1.2}
+.nav-inner>nav>a,.nav-dropdown>summary{min-height:46px;display:inline-flex;align-items:center;line-height:1.2}
+.nav-dropdown>summary{gap:8px}
+.dropdown-chevron{display:block;flex:0 0 15px;width:15px;height:15px;align-self:center;color:var(--ink)}
+.nav-dropdown[open] .dropdown-chevron{transform:rotate(180deg)}
+.nav-support{display:inline-flex;align-items:center;min-height:44px;font-size:12px;font-weight:500;line-height:1.2;color:var(--muted)}
+.filter-tabs button{min-height:40px;font-size:12px;font-weight:500;border-radius:7px}
+.finder-options button{font-weight:500}
+.reel-dialog-actions button{font-size:12px;font-weight:600;min-height:42px}
+.story-rail-controls button{display:inline-grid;place-items:center}.story-rail-controls .icon{width:18px;height:18px;stroke-width:2}.icon.direction-back{transform:rotate(180deg)}
+.campaign-rotation-toggle{font-weight:500;font-size:12px}
+@media(max-width:1150px){.nav-inner>nav{gap:22px;font-size:13px}}
+@media(max-width:1000px){.nav-support{display:none}.campaign-copy .hero-buttons .button{font-size:12px;padding-inline:15px;min-height:44px}}
+@media(max-width:720px){
+ .campaign-panel .hero-buttons .button{min-height:40px;padding:9px 13px;font-size:11px;gap:7px;border-radius:7px;font-weight:600}
+ .campaign-panel .hero-buttons .button .icon{width:15px;height:15px;stroke-width:2}
+ .home-page .favourites .add-product{font-size:12px;min-height:44px;padding:9px 7px;gap:5px;border-radius:7px}
+ .home-page .favourites .add-product .icon{width:17px;height:17px}
+ .nav-inner>nav{font-size:15px}.nav-dropdown>summary{min-height:46px}
+ .dropdown-chevron{flex-basis:16px;width:16px;height:16px}
+ .campaign-rotation-toggle{font-size:11px}
+ .product-actions .button{font-size:14px;min-height:48px}
+}
+@media(max-width:360px){.campaign-panel .hero-buttons .button{font-size:10px;padding-inline:11px}.home-page .favourites .add-product{font-size:11px}}

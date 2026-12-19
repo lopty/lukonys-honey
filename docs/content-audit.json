@@ -1,0 +1,425 @@
+[
+  {
+    "path": "/",
+    "words": 1114,
+    "h2": 13,
+    "h3": 23,
+    "faq": 6,
+    "internalLinks": 20,
+    "descriptionLength": 146
+  },
+  {
+    "path": "/shop/",
+    "words": 696,
+    "h2": 2,
+    "h3": 14,
+    "faq": 4,
+    "internalLinks": 16,
+    "descriptionLength": 164
+  },
+  {
+    "path": "/honey/raspberry-honey/",
+    "words": 987,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 10,
+    "descriptionLength": 157
+  },
+  {
+    "path": "/honey/summer-blossom-honey/",
+    "words": 937,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 9,
+    "descriptionLength": 149
+  },
+  {
+    "path": "/honey/ginger-lemon-honey/",
+    "words": 955,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 11,
+    "descriptionLength": 157
+  },
+  {
+    "path": "/honey/dark-chocolate-honey/",
+    "words": 987,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 9,
+    "descriptionLength": 149
+  },
+  {
+    "path": "/honey/buckwheat-honey/",
+    "words": 958,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 10,
+    "descriptionLength": 153
+  },
+  {
+    "path": "/honey/blackcurrant-honey/",
+    "words": 907,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 9,
+    "descriptionLength": 153
+  },
+  {
+    "path": "/honey/cranberry-honey/",
+    "words": 952,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 9,
+    "descriptionLength": 149
+  },
+  {
+    "path": "/honey/quince-honey/",
+    "words": 917,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 10,
+    "descriptionLength": 148
+  },
+  {
+    "path": "/honey/mint-honey/",
+    "words": 905,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 9,
+    "descriptionLength": 156
+  },
+  {
+    "path": "/honey/sea-buckthorn-honey/",
+    "words": 935,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 9,
+    "descriptionLength": 151
+  },
+  {
+    "path": "/honey/mini-honey-tasting-set/",
+    "words": 999,
+    "h2": 4,
+    "h3": 12,
+    "faq": 8,
+    "internalLinks": 9,
+    "descriptionLength": 154
+  },
+  {
+    "path": "/explore/",
+    "words": 432,
+    "h2": 3,
+    "h3": 23,
+    "faq": 0,
+    "internalLinks": 22,
+    "descriptionLength": 134
+  },
+  {
+    "path": "/collections/everyday-moments/",
+    "words": 533,
+    "h2": 7,
+    "h3": 4,
+    "faq": 2,
+    "internalLinks": 9,
+    "descriptionLength": 135
+  },
+  {
+    "path": "/collections/thoughtful-gifts/",
+    "words": 514,
+    "h2": 7,
+    "h3": 4,
+    "faq": 2,
+    "internalLinks": 9,
+    "descriptionLength": 132
+  },
+  {
+    "path": "/collections/around-the-table/",
+    "words": 528,
+    "h2": 8,
+    "h3": 4,
+    "faq": 2,
+    "internalLinks": 10,
+    "descriptionLength": 153
+  },
+  {
+    "path": "/collections/mindful-living/",
+    "words": 499,
+    "h2": 8,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 6,
+    "descriptionLength": 141
+  },
+  {
+    "path": "/for/breakfast/",
+    "words": 774,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 11,
+    "descriptionLength": 154
+  },
+  {
+    "path": "/for/tea-time/",
+    "words": 716,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 12,
+    "descriptionLength": 143
+  },
+  {
+    "path": "/for/cheese-boards/",
+    "words": 700,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 13,
+    "descriptionLength": 153
+  },
+  {
+    "path": "/for/baking/",
+    "words": 719,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 11,
+    "descriptionLength": 146
+  },
+  {
+    "path": "/for/gifts-for-her/",
+    "words": 710,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 12,
+    "descriptionLength": 152
+  },
+  {
+    "path": "/for/corporate-gifts/",
+    "words": 720,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 10,
+    "descriptionLength": 145
+  },
+  {
+    "path": "/for/wedding-favours/",
+    "words": 790,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 10,
+    "descriptionLength": 150
+  },
+  {
+    "path": "/for/ramadan-eid/",
+    "words": 697,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 11,
+    "descriptionLength": 147
+  },
+  {
+    "path": "/for/emirati-hospitality/",
+    "words": 709,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 13,
+    "descriptionLength": 153
+  },
+  {
+    "path": "/for/indian-breakfast/",
+    "words": 679,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 13,
+    "descriptionLength": 140
+  },
+  {
+    "path": "/for/british-breakfast/",
+    "words": 697,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 13,
+    "descriptionLength": 154
+  },
+  {
+    "path": "/for/baltic-breakfast/",
+    "words": 675,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 13,
+    "descriptionLength": 148
+  },
+  {
+    "path": "/for/levantine-breakfast/",
+    "words": 681,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 12,
+    "descriptionLength": 150
+  },
+  {
+    "path": "/for/daily-rituals/",
+    "words": 693,
+    "h2": 6,
+    "h3": 10,
+    "faq": 4,
+    "internalLinks": 12,
+    "descriptionLength": 147
+  },
+  {
+    "path": "/for/blood-sugar/",
+    "words": 619,
+    "h2": 5,
+    "h3": 6,
+    "faq": 4,
+    "internalLinks": 6,
+    "descriptionLength": 157
+  },
+  {
+    "path": "/for/families/",
+    "words": 629,
+    "h2": 5,
+    "h3": 6,
+    "faq": 4,
+    "internalLinks": 6,
+    "descriptionLength": 148
+  },
+  {
+    "path": "/for/active-mornings/",
+    "words": 668,
+    "h2": 6,
+    "h3": 9,
+    "faq": 4,
+    "internalLinks": 10,
+    "descriptionLength": 157
+  },
+  {
+    "path": "/our-story/",
+    "words": 444,
+    "h2": 3,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 4,
+    "descriptionLength": 141
+  },
+  {
+    "path": "/journal/",
+    "words": 360,
+    "h2": 2,
+    "h3": 7,
+    "faq": 0,
+    "internalLinks": 9,
+    "descriptionLength": 92
+  },
+  {
+    "path": "/journal/a-better-breakfast-board/",
+    "words": 519,
+    "h2": 8,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 9,
+    "descriptionLength": 154
+  },
+  {
+    "path": "/journal/choosing-a-honey-gift/",
+    "words": 518,
+    "h2": 8,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 9,
+    "descriptionLength": 146
+  },
+  {
+    "path": "/journal/floral-or-bold-honey/",
+    "words": 513,
+    "h2": 8,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 10,
+    "descriptionLength": 144
+  },
+  {
+    "path": "/journal/three-ways-with-raspberry-honey/",
+    "words": 490,
+    "h2": 8,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 9,
+    "descriptionLength": 149
+  },
+  {
+    "path": "/journal/the-lithuanian-honey-story/",
+    "words": 490,
+    "h2": 8,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 10,
+    "descriptionLength": 151
+  },
+  {
+    "path": "/frequently-asked-questions/",
+    "words": 440,
+    "h2": 2,
+    "h3": 2,
+    "faq": 8,
+    "internalLinks": 4,
+    "descriptionLength": 97
+  },
+  {
+    "path": "/contact/",
+    "words": 355,
+    "h2": 2,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 5,
+    "descriptionLength": 122
+  },
+  {
+    "path": "/ordering-delivery/",
+    "words": 524,
+    "h2": 6,
+    "h3": 3,
+    "faq": 3,
+    "internalLinks": 4,
+    "descriptionLength": 110
+  },
+  {
+    "path": "/privacy/",
+    "words": 526,
+    "h2": 5,
+    "h3": 3,
+    "faq": 2,
+    "internalLinks": 4,
+    "descriptionLength": 84
+  },
+  {
+    "path": "/404/",
+    "words": 19,
+    "h2": 0,
+    "h3": 0,
+    "faq": 0,
+    "internalLinks": 1,
+    "descriptionLength": 86
+  }
+]

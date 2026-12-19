@@ -1,0 +1,1 @@
+export const site={name:'Lukonys Honey',url:'https://lukonyshoney.com',whatsapp:'971528997023',phone:'+971 52 899 7023',tagline:'Pure Lithuanian honey. Full of flavour.',description:'Shop Lithuanian raw honey, fruit and berry blends, and honey gift sets. Choose your jars and enquire about price, stock and delivery directly on WhatsApp.',locale:'en_AE'};

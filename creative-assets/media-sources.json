@@ -1,0 +1,18 @@
+{
+  "generated": [
+    {
+      "name": "honey-campaign-banner-v1",
+      "file": "exec-5ad2b54e-fe5e-4f11-9e61-dd39a3bc9a16.png"
+    },
+    {
+      "name": "raspberry-breakfast-campaign-v1",
+      "file": "exec-8770f00c-3a73-4b1e-9767-2026ba23988f.png"
+    },
+    {
+      "name": "ginger-lemon-tea-campaign-v1",
+      "file": "exec-d6628939-8e55-428a-b05e-173d80a0987f.png"
+    }
+  ],
+  "tool": "built-in image_gen",
+  "note": "Campaign compositions generated from the actual product references. Product catalogue photos remain unchanged. MP4s are edited motion from these still photographs, not live filmed footage."
+}
